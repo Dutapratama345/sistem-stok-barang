@@ -28,3 +28,21 @@ melalui REST API.
 ## Database
 Menggunakan SQLite dengan tabel barang yang memiliki
 kolom id, nama_barang, kategori, harga, dan stok.
+
+## Daftar Endpoint REST API
+
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| GET | /api/barang | Menampilkan semua barang |
+| POST | /api/barang | Menambahkan barang |
+| PUT | /api/barang/id | Memperbarui barang |
+| DELETE | /api/barang/id | Menghapus barang |
+
+## Menjalankan Aplikasi
+
+Jalankan aplikasi dengan perintah:
+
+python app.py
+
+Aplikasi berjalan pada:
+http://127.0.0.1:5000
