@@ -46,3 +46,20 @@ python app.py
 
 Aplikasi berjalan pada:
 http://127.0.0.1:5000
+
+## Menjalankan Aplikasi dengan Docker
+
+### Membuat Docker Image
+
+docker build -t sistem-stok-barang .
+
+### Menjalankan Container
+
+docker run -d -p 5000:5000 --name stok-barang sistem-stok-barang
+
+### Memeriksa Container
+
+docker ps
+
+Aplikasi dapat diakses melalui:
+http://localhost:5000
